@@ -25,7 +25,7 @@ LLM client ──MCP (HTTP, OAuth)──► /mcp  ┐
                                               ESP32 (robot)
 ```
 
-This is the **cloud consumer** of [`esp32-loop`](../esp32-loop) — the bench tool
+This is the **cloud consumer** of `esp32-loop` (a private repo) — the bench tool
 that flashes the board and provisions its WiFi over BLE. esp32-loop owns the
 local write→flash→observe→control loop; esp32-mcp re-exposes the *control + observe*
 half to remote LLMs once the board is on the network. The verb surface is the
